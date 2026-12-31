@@ -1,0 +1,27 @@
+{
+  "project": "my-annual-film",
+  "title": "我的一年",
+  "fps": 24,
+  "versions": [
+    {
+      "id": "sound-01", "stage": "audio", "label": "声音 01", "duration": 12,
+      "tracks": {"mix":"media/mix.m4a","voice":"media/voice.m4a","music":"media/music.m4a"},
+      "lines": [
+        {"id":"a","at":0.5,"text":"那天，他给我看了一张照片。"},
+        {"id":"b","at":6.2,"text":"后来，我才看懂那张照片。"}
+      ],
+      "sections":[[0,"那天"],[6,"后来"]],
+      "video":null, "shots":[]
+    },
+    {
+      "id": "sketch-01", "stage": "sketch", "label": "草图 01", "duration": 12,
+      "tracks": {"mix":"media/mix.m4a","voice":"media/voice.m4a","music":"media/music.m4a"},
+      "lines": [
+        {"id":"a","at":0.5,"text":"那天，他给我看了一张照片。"},
+        {"id":"b","at":6.2,"text":"后来，我才看懂那张照片。"}
+      ],
+      "sections":[[0,"那天"],[6,"后来"]],
+      "video":"media/sketch.mp4", "shots":[[0,"照片背面"],[4,"翻面"],[7.5,"窗外"]]
+    }
+  ]
+}

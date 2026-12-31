@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 年度记忆电影导演"
+  short_description: "从真实记录找故事，先听声音再看草图，用六轨导演台逐版审片"
+  default_prompt: "请用 $annual-memory-film 帮我把这一年的真实经历拍成一部短片，先从我指定的资料找故事。"
